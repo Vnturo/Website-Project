@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Game hub</title>
+    <link rel="stylesheet" href="mainLight.css" id="theme-stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* CSS for centering the table */
+        body, html {
+            height: 100%;
+            margin: 0;
+        }
+        .center-table {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="Images/controlLogo.png" alt="Game hub logo" id="logo">
+
+        <nav>
+            <ul>
+                <button id="theme-toggle">Toggle Theme</button>
+                <li><a href="vid.html">Videos</a></li>
+                <li><a href="news.html">Game News</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a>   </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div style="height: 100px;"></div>
+        <!-- Center the table in the middle of the screen -->
+        <div class="center-table">
+            <div style="height: 600px;"></div>
+            <table style="width: 80%; height: 80%;">
+                <!-- First Row -->
+                <tr>
+                    <td>
+                        <img src="Valorant/hero1" style="height: 400px;" alt="Hero 1">
+                        <p>       HERO 1</p>
+                    </td>
+                    <td>
+                        <img src="Valorant/hero2" style="height: 400px;" alt="Hero 2">
+                        <p>       HERO 2</p>
+                    </td>
+                    <td>
+                        <img src="Valorant/hero3" style="height: 400px;" alt="Hero 3">
+                        <p>       HERO 3</p>
+                    </td>
+                </tr>
+                <!-- Second Row -->
+                <tr>
+                    <td>
+                        <div class="chart" style="width: 400px; height: 400px;">
+                            <canvas id="chart1"></canvas>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="chart" style="width: 400px; height: 400px;">
+                            <canvas id="chart2"></canvas>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="chart" style="width: 400px; height: 400px;">
+                            <canvas id="chart3"></canvas>
+                        </div>
+                    </td>
+                </tr>
+                <!-- Third Row -->
+                <tr>
+                    <td>
+                        <img src="Valorant/hero4" style="height: 400px;" alt="Hero 4">
+                        <p>       HERO 4</p>
+                    </td>
+                    <td>
+                        <img src="Valorant/hero5" style="height: 400px;" alt="Hero 5">
+                        <p>       HERO 5</p>
+                    </td>
+                    <td>
+                        <img src="Valorant/hero6" style="height: 400px;" alt="Hero 6">
+                        <p>       HERO 6</p>
+                    </td>
+                </tr>
+                <!-- Fourth Row -->
+                <tr>
+                    <td>
+                        <div class="chart" style="width: 400px; height: 400px;">
+                            <canvas id="chart4"></canvas>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="chart" style="width: 400px; height: 400px;">
+                            <canvas id="chart5"></canvas>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="chart" style="width: 400px; height: 400px;">
+                            <canvas id="chart6"></canvas>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Game hub. All rights reserved.</p>
+    </footer>
+
+    
+    <!-- JavaScript to create and display the charts -->
+    <script>
+        // Function to generate random values for the charts
+        function generateRandomValues() {
+            return Array.from({ length: 5 }, () => Math.floor(Math.random() * 100));
+        }
+    
+        // Chart 1: Sample Chart with random values
+        var ctx1 = document.getElementById('chart1').getContext('2d');
+        var chart1 = new Chart(ctx1, {
+            type: 'radar',
+            data: {
+                labels: ['Strength', 'Speed', 'Agility', 'Intelligence', 'Endurance'],
+                datasets: [{
+                    label: 'Character Stats',
+                    data: generateRandomValues(),
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    borderWidth: 2,
+                    backgroundColor: 'rgba(75, 192, 192, 0.3)'
+                }]
+            }
+        });
+    
+        // Chart 2: Sample Chart with random values
+        var ctx2 = document.getElementById('chart2').getContext('2d');
+        var chart2 = new Chart(ctx2, {
+            type: 'radar',
+            data: {
+                labels: ['Strength', 'Speed', 'Agility', 'Intelligence', 'Endurance'],
+                datasets: [{
+                    label: 'Character Stats',
+                    data: generateRandomValues(),
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    borderWidth: 2,
+                    backgroundColor: 'rgba(75, 192, 192, 0.3)'
+                }]
+            }
+        });
+    
+        // Chart 3: Sample Chart with random values
+        var ctx3 = document.getElementById('chart3').getContext('2d');
+        var chart3 = new Chart(ctx3, {
+            type: 'radar',
+            data: {
+                labels: ['Strength', 'Speed', 'Agility', 'Intelligence', 'Endurance'],
+                datasets: [{
+                    label: 'Character Stats',
+                    data: generateRandomValues(),
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    borderWidth: 2,
+                    backgroundColor: 'rgba(75, 192, 192, 0.3)'
+                }]
+            }
+        });
+    
+        // Chart 4: Sample Chart with random values
+        var ctx4 = document.getElementById('chart4').getContext('2d');
+        var chart4 = new Chart(ctx4, {
+            type: 'radar',
+            data: {
+                labels: ['Strength', 'Speed', 'Agility', 'Intelligence', 'Endurance'],
+                datasets: [{
+                    label: 'Character Stats',
+                    data: generateRandomValues(),
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    borderWidth: 2,
+                    backgroundColor: 'rgba(75, 192, 192, 0.3)'
+                }]
+            }
+        });
+    
+        // Chart 5: Sample Chart with random values
+        var ctx5 = document.getElementById('chart5').getContext('2d');
+        var chart5 = new Chart(ctx5, {
+            type: 'radar',
+            data: {
+                labels: ['Strength', 'Speed', 'Agility', 'Intelligence', 'Endurance'],
+                datasets: [{
+                    label: 'Character Stats',
+                    data: generateRandomValues(),
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    borderWidth: 2,
+                    backgroundColor: 'rgba(75, 192, 192, 0.3)'
+                }]
+            }
+        });
+    
+        // Chart 6: Sample Chart with random values
+        var ctx6 = document.getElementById('chart6').getContext('2d');
+        var chart6 = new Chart(ctx6, {
+            type: 'radar',
+            data: {
+                labels: ['Strength', 'Speed', 'Agility', 'Intelligence', 'Endurance'],
+                datasets: [{
+                    label: 'Character Stats',
+                    data: generateRandomValues(),
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    borderWidth: 2,
+                    backgroundColor: 'rgba(75, 192, 192, 0.3)'
+                }]
+            }
+        });
+    </script>
+
+
+    <!-- JavaScript for the theme toggle -->
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+        const themeStylesheet = document.getElementById("theme-stylesheet");
+        let isDarkMode = false;
+
+        themeToggle.addEventListener("click", () => {
+            if (isDarkMode) {
+                themeStylesheet.href = "mainLight.css";
+            } else {
+                themeStylesheet.href = "mainDark.css";
+            }
+
+            isDarkMode = !isDarkMode;
+        });
+    </script>
+</body>
+</html>
